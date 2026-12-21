@@ -1,9 +1,0 @@
-{
-  "name": "PageKit",
-  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-24-bookworm",
-  "forwardPorts": [4173],
-  "portsAttributes": {
-    "4173": {"label": "PageKit Studio", "onAutoForward": "notify"}
-  },
-  "postStartCommand": "nohup node server.mjs >/tmp/pagekit.log 2>&1 </dev/null &"
-}
