@@ -1,14 +1,14 @@
 # PageKit · 可视化网站编辑器
 
-**[直接打开在线编辑器](https://7gt2j7n96r-rgb.github.io/scaling-palm-tree/)**　·　[查看示例网站](https://7gt2j7n96r-rgb.github.io/scaling-palm-tree/?site=1)
+**[打开访客网站](https://7gt2j7n96r-rgb.github.io/scaling-palm-tree/)**　·　**[登录云端后台](https://7gt2j7n96r-rgb.github.io/scaling-palm-tree/?admin=1)**　·　[云端版说明与源码](./cloud/README.md)
 
-无需下载或启动本地服务。点选画布即可改文字、字体、背景、图片和表格。手机上可用底部的「图层 / 组件」和「属性」按钮。
+网页使用 GitHub Pages 和 Supabase PostgreSQL。用管理密钥登录后，可在浏览器里编辑文字、字体、图片、背景、布局和表格。草稿自动保存到云端。点击「发布 → 确认发布」，其他人打开同一网址就能看到最新版。已打开的页面会在前台每 20 秒检查更新。
 
-**在线版保存在当前浏览器。** 点击「发布」会更新本浏览器中的访客预览。其他设备打开同一链接时，会看到各自的内容或初始示例。需要换设备时，可用左上角项目菜单导出和导入 JSON 模板。在线版也可以读取允许跨域访问的公开 API。
+后台登录密钥由所有者单独保管，仓库中没有密钥。旧版浏览器草稿保留在原设备。可在原浏览器打开[旧版编辑器](https://7gt2j7n96r-rgb.github.io/scaling-palm-tree/?local=1)导出 JSON，然后在云端后台导入。共享数据表需单独迁移。
 
-## 运行带数据库的完整版本
+## 本地独立版
 
-完整版本使用 Node.js 和 SQLite，支持跨设备共享已发布的页面和数据表、接收访客留言。源码位于 `main` 分支，GitHub Pages 从独立的 `gh-pages` 分支提供上述在线版。
+以下说明适用于仓库根目录中的 Node.js 和 SQLite 版本。本机数据与云端数据分开保存。编辑云端网站请使用上方的「登录云端后台」。
 
 建议使用 [Node.js 24 LTS](https://nodejs.org/)，最低版本为 22.13。仓库内有构建好的前端，正常使用无需安装 npm 依赖。
 
